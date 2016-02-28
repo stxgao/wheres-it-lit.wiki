@@ -8,3 +8,5 @@ What's planned:
 * host it on a domain
 * suggestion searches (might be impossible with our api)
 * Make front end prettier (opaque background?)
+
+* adjust the radius of circles (how far you are willing to drive)
