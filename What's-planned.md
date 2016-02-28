@@ -10,3 +10,5 @@ What's planned:
 * Make front end prettier (opaque background?)
 
 * adjust the radius of circles (how far you are willing to drive)
+
+* api call to pass in multiple artists
